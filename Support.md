@@ -3,4 +3,4 @@ Thank you for having a look at the bci-calendar custom Power BI visual. You are 
 
 If you have any questions, suggestions, or issues using the custom visual in Power BI, please create a new [Issue](../issues) or [email me](mailto:merinodev@outlook.com?subject=bci-calendar%20Support%20Request) directly.
 
-For help getting started with using the bci-calendar custom Power BI visual, please review the [README](../../README.md).
+For help getting started with using the bci-calendar custom Power BI visual, please review the [README](../README.md).
